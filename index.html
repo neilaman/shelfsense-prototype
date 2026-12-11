@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | ShelfSense (prototype)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+
+<div id="topbar">
+  <span>Hours: Mon-Fri 8:00 AM - 5:00 PM</span>
+  <span><a href="mailto:library@example.edu">library@example.edu</a></span>
+</div>
+
+<div id="sticky-top">
+<header id="site-header">
+  <a href="index.html" id="brand">
+    <img src="assets/img/logo.png" alt="ShelfSense logo" width="48" height="48">
+    <span>ShelfSense</span>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report Damage</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track Ticket</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="Account"><ul><li><a href="login.html">Log in</a></li><li><a href="register.html">Register</a></li></ul></nav>
+</header>
+</div>
+
+<main id="main">
+<p><em>Prototype: static wireframe with sample data. Forms do not submit. <a href="sitemap.html">All pages</a></em></p>
+<section id="hero">
+  <h1>Report damaged books. Request new ones. Track every step.</h1>
+  <p>ShelfSense connects library users and staff so damaged books get repaired or replaced and requested titles get acquired.</p>
+  <p><a href="report-new.html">Report a Damaged Book</a> <a href="request-new.html">Request a Book</a></p>
+  <form action="catalog.html" method="get" role="search">
+    <label for="hero-q">Search the catalog</label>
+    <input id="hero-q" type="search" name="q" placeholder="Title, author, or ISBN">
+    <button type="submit">Search</button>
+  </form>
+</section>
+
+<section id="stats" aria-label="Library at a glance">
+  <ul>
+    <li><strong>3</strong> titles in catalog</li>
+    <li><strong>1</strong> open damage reports</li>
+    <li><strong>0</strong> books repaired or replaced</li>
+    <li><strong>1</strong> book requests in progress</li>
+  </ul>
+</section>
+
+<section id="services">
+  <h2>What you can do here</h2>
+  <article><h3>Report Book Damage</h3><p>Found torn pages, water damage, or a broken spine? Send a report with photos so staff can act on it.</p><a href="report-new.html">Report damage</a></article>
+  <article><h3>Request a Book</h3><p>Need a title the library does not have, a replacement, or another copy? Submit a request.</p><a href="request-new.html">Make a request</a></article>
+  <article><h3>Track Your Ticket</h3><p>Every report and request gets a ticket number. Check its status any time.</p><a href="track.html">Track a ticket</a></article>
+</section>
+
+<section id="how-it-works">
+  <h2>How it works</h2>
+  <ol>
+    <li><strong>Log in</strong> with your school account.</li>
+    <li><strong>Submit</strong> a damage report or a book request.</li>
+    <li><strong>Staff review</strong> it, assign it, and update the status.</li>
+    <li><strong>Get notified</strong> when it is repaired, replaced, or available.</li>
+  </ol>
+</section>
+
+<section id="status-guide">
+  <h2>Ticket statuses</h2>
+  <p>Damage report: Submitted, Under Review, Assigned, In Repair, Repaired, For Replacement, Replaced, Rejected, Closed.</p>
+  <p>Book request: Submitted, Under Review, Approved, Ordered, Received, Available, Rejected, Cancelled.</p>
+</section>
+
+<section id="announcements">
+  <h2>Announcements</h2>
+  <article><h3>Welcome to ShelfSense</h3><p><time>Oct 20, 2026</time></p><p>Report damaged books and request new titles online. Track every ticket from submission to resolution.</p></article>
+</section>
+
+<section id="track-quick">
+  <h2>Already have a ticket?</h2>
+  <form action="track.html" method="get">
+    <label for="tq">Ticket number</label>
+    <input id="tq" name="ticket" placeholder="e.g. DMG-2026-A1B2C3" required>
+    <button type="submit">Check status</button>
+  </form>
+</section>
+
+<section id="faq-preview">
+  <h2>Frequently asked questions</h2>
+  <details><summary>How do I report a damaged book?</summary><p>Log in, open Report Damage, enter the book's accession number, describe the damage, and attach photos.</p></details>
+  <details><summary>How do I request a book the library does not have?</summary><p>Log in, open Request a Book, and fill in the title, author, and your reason.</p></details>
+  <details><summary>How can I check the status of my report or request?</summary><p>Use Track Ticket with your ticket number, or log in and open My Tickets.</p></details>
+  <p><a href="faq.html">See all FAQs</a></p>
+</section>
+
+<section id="join">
+  <h2>Ready to get started?</h2>
+  <p><a href="register.html">Create an account</a> or <a href="login.html">log in</a>.</p>
+</section>
+
+</main>
+
+<footer id="site-footer">
+  <section>
+    <h2>ShelfSense</h2>
+    <p>Library Book Damage &amp; Request System for World Citi Colleges.</p>
+  </section>
+  <section>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report a Damaged Book</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track a Ticket</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Help</h2>
+    <ul>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+    </ul>
+  </section>
+  <p id="copyright">&copy; 2026 ShelfSense. All rights reserved.</p>
+</footer>
+</body>
+</html>

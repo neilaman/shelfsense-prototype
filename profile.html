@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile | ShelfSense (prototype)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+
+<div id="topbar">
+  <span>Hours: Mon-Fri 8:00 AM - 5:00 PM</span>
+  <span><a href="mailto:library@example.edu">library@example.edu</a></span>
+</div>
+
+<div id="sticky-top">
+<header id="site-header">
+  <a href="index.html" id="brand">
+    <img src="assets/img/logo.png" alt="ShelfSense logo" width="48" height="48">
+    <span>ShelfSense</span>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report Damage</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track Ticket</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="Account"><ul><li><a href="dashboard.html">Dashboard</a></li><li><a href="tickets.html">My Tickets</a></li><li><a href="notifications.html">Notifications (2)</a></li><li><a href="profile.html">Sam</a></li><li><a href="login.html">Log out</a></li></ul></nav>
+</header>
+</div>
+
+<main id="main">
+<p><em>Prototype: static wireframe with sample data. Forms do not submit. <a href="sitemap.html">All pages</a></em></p>
+<h1>My Profile</h1>
+<p>School ID: 2026-0001 | Email: student@shelfsense.local | Role: Member</p>
+<form action="#" method="post">
+  <p><label for="first_name">First name</label><br><input id="first_name" type="text" name="first_name" value="Sam" required></p>
+  <p><label for="last_name">Last name</label><br><input id="last_name" type="text" name="last_name" value="Student" required></p>
+  <p><label for="phone">Phone</label><br><input id="phone" type="text" name="phone" value=""></p>
+  <p><label for="department">Department</label><br><select id="department" name="department" required><option>College of Information Technology</option><option>College of Business</option></select></p>
+  <button type="submit">Save profile</button>
+</form>
+<h2>Change password</h2>
+<form action="#" method="post">
+  <p><label for="current_password">Current password</label><br><input id="current_password" type="password" name="current_password" value="" required></p>
+  <p><label for="new_password">New password</label><br><input id="new_password" type="password" name="new_password" value="" required></p>
+  <p><label for="confirm_new_password">Confirm new password</label><br><input id="confirm_new_password" type="password" name="confirm_new_password" value="" required></p>
+  <button type="submit">Change password</button>
+</form>
+
+</main>
+
+<footer id="site-footer">
+  <section>
+    <h2>ShelfSense</h2>
+    <p>Library Book Damage &amp; Request System for World Citi Colleges.</p>
+  </section>
+  <section>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report a Damaged Book</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track a Ticket</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Help</h2>
+    <ul>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+    </ul>
+  </section>
+  <p id="copyright">&copy; 2026 ShelfSense. All rights reserved.</p>
+</footer>
+</body>
+</html>

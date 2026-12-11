@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Damage Reports | ShelfSense (prototype)</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+
+<div id="topbar">
+  <span>Hours: Mon-Fri 8:00 AM - 5:00 PM</span>
+  <span><a href="mailto:library@example.edu">library@example.edu</a></span>
+</div>
+
+<div id="sticky-top">
+<header id="site-header">
+  <a href="../index.html" id="brand">
+    <img src="../assets/img/logo.png" alt="ShelfSense logo" width="48" height="48">
+    <span>ShelfSense</span>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../catalog.html">Catalog</a></li>
+      <li><a href="../report-new.html">Report Damage</a></li>
+      <li><a href="../request-new.html">Request a Book</a></li>
+      <li><a href="../track.html">Track Ticket</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="Account"><ul><li><a href="../staff/dashboard.html">Dashboard</a></li><li><a href="../notifications.html">Notifications (3)</a></li><li><a href="../profile.html">Lia</a></li><li><a href="../login.html">Log out</a></li></ul></nav>
+</header>
+  <nav id="staff-nav" aria-label="Staff">
+    <strong>Staff:</strong>
+    <a href="../staff/reports.html">Damage Reports</a> |
+    <a href="../staff/requests.html">Book Requests</a> |
+    <a href="../staff/books.html">Books</a> |
+    <a href="../staff/manage.html">Content &amp; Lists</a> |
+    <a href="../staff/messages.html">Messages</a> |
+    <a href="../staff/users.html">Users</a> |
+    <a href="../staff/settings.html">Settings</a> |
+    <a href="../staff/logs.html">Audit Log</a>
+  </nav>
+</div>
+
+<main id="main">
+<p><em>Prototype: static wireframe with sample data. Forms do not submit. <a href="../sitemap.html">All pages</a></em></p>
+<h1>Damage Reports</h1>
+<p><a href="reports.html">Damage reports</a> | <a href="requests.html">Book requests</a></p>
+<form action="#" method="get">
+  <label for="q">Search</label> <input id="q" name="q" placeholder="Ticket no. or title">
+  <label for="Status">Status</label> <select id="Status" name="Status"><option>All</option><option>Unassigned (open)</option><option>Submitted</option><option>Under Review</option><option>Assigned</option><option>In Repair</option><option>Repaired</option><option>For Replacement</option><option>Replaced</option><option>Rejected</option><option>Closed</option></select>
+  <label><input type="checkbox" name="mine"> Only mine</label>
+  <button type="submit">Filter</button>
+</form>
+<table>
+<thead><tr><th>Ticket</th><th>Book</th><th>From</th><th>Assigned to</th><th>Severity</th><th>Status</th><th>Date</th></tr></thead>
+<tbody>
+<tr><td><a href="ticket.html">DMG-2026-A1B2C3</a></td><td>Introduction to Algorithms</td><td>Sam Student</td><td>Lia Librarian</td><td>Moderate</td><td>In Repair</td><td>2026-10-19</td></tr>
+<tr><td><a href="ticket.html">DMG-2026-D4E5F6</a></td><td>Effective Java</td><td>Sam Student</td><td>Unassigned</td><td>Minor</td><td>Submitted</td><td>2026-10-21</td></tr>
+</tbody>
+</table>
+
+</main>
+
+<footer id="site-footer">
+  <section>
+    <h2>ShelfSense</h2>
+    <p>Library Book Damage &amp; Request System for World Citi Colleges.</p>
+  </section>
+  <section>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="../catalog.html">Catalog</a></li>
+      <li><a href="../report-new.html">Report a Damaged Book</a></li>
+      <li><a href="../request-new.html">Request a Book</a></li>
+      <li><a href="../track.html">Track a Ticket</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Help</h2>
+    <ul>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact Us</a></li>
+      <li><a href="../privacy.html">Privacy Policy</a></li>
+      <li><a href="../terms.html">Terms of Use</a></li>
+    </ul>
+  </section>
+  <p id="copyright">&copy; 2026 ShelfSense. All rights reserved.</p>
+</footer>
+</body>
+</html>

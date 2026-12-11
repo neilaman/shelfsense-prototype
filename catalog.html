@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalog | ShelfSense (prototype)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+
+<div id="topbar">
+  <span>Hours: Mon-Fri 8:00 AM - 5:00 PM</span>
+  <span><a href="mailto:library@example.edu">library@example.edu</a></span>
+</div>
+
+<div id="sticky-top">
+<header id="site-header">
+  <a href="index.html" id="brand">
+    <img src="assets/img/logo.png" alt="ShelfSense logo" width="48" height="48">
+    <span>ShelfSense</span>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report Damage</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track Ticket</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="Account"><ul><li><a href="login.html">Log in</a></li><li><a href="register.html">Register</a></li></ul></nav>
+</header>
+</div>
+
+<main id="main">
+<p><em>Prototype: static wireframe with sample data. Forms do not submit. <a href="sitemap.html">All pages</a></em></p>
+<h1>Book Catalog</h1>
+<form action="#" method="get" role="search">
+  <label for="q">Search</label> <input id="q" type="search" name="q" placeholder="Title, author, or ISBN">
+  <label for="Category">Category</label> <select id="Category" name="Category"><option>All categories</option><option>Computer Science</option><option>Mathematics</option><option>Science</option><option>Business and Management</option><option>Education</option><option>Literature</option><option>Reference</option></select>
+  <button type="submit">Search</button>
+</form>
+<p>3 result(s)</p>
+<table>
+<thead><tr><th>Title</th><th>Author</th><th>Category</th><th>Copies available</th><th></th></tr></thead>
+<tbody>
+<tr><td><a href="book.html">Introduction to Algorithms</a></td><td>Cormen, Leiserson, Rivest, Stein</td><td>Computer Science</td><td>2 of 2</td><td><a href="book.html">View</a></td></tr>
+<tr><td><a href="book.html">Effective Java</a></td><td>Joshua Bloch</td><td>Computer Science</td><td>1 of 1</td><td><a href="book.html">View</a></td></tr>
+<tr><td><a href="book.html">Fundamentals of Database Systems</a></td><td>Elmasri, Navathe</td><td>Computer Science</td><td>1 of 1</td><td><a href="book.html">View</a></td></tr>
+</tbody>
+</table>
+<nav aria-label="Pages">Page 1 of 1</nav>
+
+</main>
+
+<footer id="site-footer">
+  <section>
+    <h2>ShelfSense</h2>
+    <p>Library Book Damage &amp; Request System for World Citi Colleges.</p>
+  </section>
+  <section>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report a Damaged Book</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track a Ticket</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Help</h2>
+    <ul>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+    </ul>
+  </section>
+  <p id="copyright">&copy; 2026 ShelfSense. All rights reserved.</p>
+</footer>
+</body>
+</html>

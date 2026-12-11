@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DMG-2026-A1B2C3 | ShelfSense (prototype)</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+
+<div id="topbar">
+  <span>Hours: Mon-Fri 8:00 AM - 5:00 PM</span>
+  <span><a href="mailto:library@example.edu">library@example.edu</a></span>
+</div>
+
+<div id="sticky-top">
+<header id="site-header">
+  <a href="../index.html" id="brand">
+    <img src="../assets/img/logo.png" alt="ShelfSense logo" width="48" height="48">
+    <span>ShelfSense</span>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../catalog.html">Catalog</a></li>
+      <li><a href="../report-new.html">Report Damage</a></li>
+      <li><a href="../request-new.html">Request a Book</a></li>
+      <li><a href="../track.html">Track Ticket</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="Account"><ul><li><a href="../staff/dashboard.html">Dashboard</a></li><li><a href="../notifications.html">Notifications (3)</a></li><li><a href="../profile.html">Lia</a></li><li><a href="../login.html">Log out</a></li></ul></nav>
+</header>
+  <nav id="staff-nav" aria-label="Staff">
+    <strong>Staff:</strong>
+    <a href="../staff/reports.html">Damage Reports</a> |
+    <a href="../staff/requests.html">Book Requests</a> |
+    <a href="../staff/books.html">Books</a> |
+    <a href="../staff/manage.html">Content &amp; Lists</a> |
+    <a href="../staff/messages.html">Messages</a> |
+    <a href="../staff/users.html">Users</a> |
+    <a href="../staff/settings.html">Settings</a> |
+    <a href="../staff/logs.html">Audit Log</a>
+  </nav>
+</div>
+
+<main id="main">
+<p><em>Prototype: static wireframe with sample data. Forms do not submit. <a href="../sitemap.html">All pages</a></em></p>
+<p><a href="reports.html">&larr; Back to list</a></p>
+<h1>DMG-2026-A1B2C3</h1>
+<p>Status: <strong>In Repair</strong> | Assigned to: Lia Librarian | Submitted 2026-10-19 09:12</p>
+<section id="details"><h2>Details</h2>
+  <dl>
+    <dt>Book</dt><dd>Introduction to Algorithms by Cormen, Leiserson, Rivest, Stein</dd>
+    <dt>Accession no.</dt><dd>ACC-000001 (copy is now: Under Repair)</dd>
+    <dt>Damage type</dt><dd>Water damage</dd>
+    <dt>Severity</dt><dd>Moderate</dd>
+    <dt>Description</dt><dd>Water stain on chapters 3-5</dd>
+    <dt>Submitted by</dt><dd>Sam Student (2026-0001, student@shelfsense.local)</dd>
+  </dl>
+  <p><a href="../request-new.html">Create a replacement request for this book</a></p>
+</section>
+<section id="photos"><h2>Photos</h2><p>[photo 1] [photo 2]</p></section>
+<section id="timeline"><h2>Status history</h2>
+  <ol><li>2026-10-19 09:12: <strong>Submitted</strong> by Sam Student</li><li>2026-10-20 14:05: <strong>In Repair</strong> by Lia Librarian - Drying then rebinding</li></ol>
+</section>
+<section id="manage"><h2>Manage ticket (staff)</h2>
+<form action="#" method="post">
+  <p><label for="status">Status</label><br><select id="status" name="status" required><option>Submitted</option><option>Under Review</option><option>Assigned</option><option>In Repair</option><option>Repaired</option><option>For Replacement</option><option>Replaced</option><option>Rejected</option><option>Closed</option></select></p>
+  <p><label for="note_for_the_history_optional">Note for the history (optional)</label><br><input id="note_for_the_history_optional" type="text" name="note_for_the_history_optional" value=""></p>
+  <p><label for="assign_to">Assign to</label><br><select id="assign_to" name="assign_to" required><option>Unassigned</option><option>Lia Librarian</option><option>System Admin</option></select></p>
+  <p><label for="severity">Severity</label><br><select id="severity" name="severity" required><option>Minor</option><option>Moderate</option><option>Severe</option></select></p>
+  <p><label for="resolution_notes_visible_to_the_reporter">Resolution notes (visible to the reporter)</label><br><textarea id="resolution_notes_visible_to_the_reporter" name="resolution_notes_visible_to_the_reporter" rows="3"></textarea></p>
+  <p><label for="charge_amount">Charge amount</label><br><input id="charge_amount" type="number" name="charge_amount" value="0.00"></p>
+  <p><label for="charge_status">Charge status</label><br><select id="charge_status" name="charge_status" required><option>None</option><option>Pending</option><option>Paid</option><option>Waived</option></select></p>
+  <button type="submit">Save changes</button>
+</form>
+</section>
+<section id="comments"><h2>Comments</h2>
+  <article><p><strong>Lia Librarian</strong> (librarian) [internal note] - 2026-10-20 10:40</p><p>Check whether the copy can be rebound in-house.</p></article>
+  <form action="#" method="post">
+    <p><label for="body">Add a comment</label><br><textarea id="body" name="body" rows="3" required></textarea></p>
+    <p><label><input type="checkbox" name="is_internal"> Internal note (hidden from the user)</label></p>
+    <button type="submit">Post comment</button>
+  </form>
+</section>
+
+</main>
+
+<footer id="site-footer">
+  <section>
+    <h2>ShelfSense</h2>
+    <p>Library Book Damage &amp; Request System for World Citi Colleges.</p>
+  </section>
+  <section>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="../catalog.html">Catalog</a></li>
+      <li><a href="../report-new.html">Report a Damaged Book</a></li>
+      <li><a href="../request-new.html">Request a Book</a></li>
+      <li><a href="../track.html">Track a Ticket</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Help</h2>
+    <ul>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact Us</a></li>
+      <li><a href="../privacy.html">Privacy Policy</a></li>
+      <li><a href="../terms.html">Terms of Use</a></li>
+    </ul>
+  </section>
+  <p id="copyright">&copy; 2026 ShelfSense. All rights reserved.</p>
+</footer>
+</body>
+</html>

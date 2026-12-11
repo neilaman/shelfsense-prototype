@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report Damage | ShelfSense (prototype)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+
+<div id="topbar">
+  <span>Hours: Mon-Fri 8:00 AM - 5:00 PM</span>
+  <span><a href="mailto:library@example.edu">library@example.edu</a></span>
+</div>
+
+<div id="sticky-top">
+<header id="site-header">
+  <a href="index.html" id="brand">
+    <img src="assets/img/logo.png" alt="ShelfSense logo" width="48" height="48">
+    <span>ShelfSense</span>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report Damage</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track Ticket</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="Account"><ul><li><a href="dashboard.html">Dashboard</a></li><li><a href="tickets.html">My Tickets</a></li><li><a href="notifications.html">Notifications (2)</a></li><li><a href="profile.html">Sam</a></li><li><a href="login.html">Log out</a></li></ul></nav>
+</header>
+</div>
+
+<main id="main">
+<p><em>Prototype: static wireframe with sample data. Forms do not submit. <a href="sitemap.html">All pages</a></em></p>
+<h1>Report a Damaged Book</h1>
+<form action="#" method="post" enctype="multipart/form-data">
+  <p><label for="accession_no">Accession number (printed on the book's label)</label><br><input id="accession_no" type="text" name="accession_no" value="" required></p>
+  <p><label for="type_of_damage">Type of damage</label><br><select id="type_of_damage" name="type_of_damage" required><option>Torn pages</option><option>Missing pages</option><option>Water damage</option><option>Cover damage</option><option>Loose binding</option><option>Writing / highlighting</option><option>Mold or pests</option><option>Other</option></select></p>
+  <p><label for="severity">Severity</label><br><select id="severity" name="severity" required><option>Minor</option><option>Moderate</option><option>Severe</option></select></p>
+  <p><label for="date_noticed">Date noticed</label><br><input id="date_noticed" type="date" name="date_noticed" value=""></p>
+  <p><label for="describe_the_damage">Describe the damage</label><br><textarea id="describe_the_damage" name="describe_the_damage" rows="5" required></textarea></p>
+  <p><label for="photos_up_to_5,_jpgpngwebp,_3_mb_each">Photos (up to 5, JPG/PNG/WebP, 3 MB each)</label><br><input id="photos_up_to_5,_jpgpngwebp,_3_mb_each" type="file" name="photos_up_to_5,_jpgpngwebp,_3_mb_each" multiple></p>
+  <button type="submit">Submit report</button>
+</form>
+
+</main>
+
+<footer id="site-footer">
+  <section>
+    <h2>ShelfSense</h2>
+    <p>Library Book Damage &amp; Request System for World Citi Colleges.</p>
+  </section>
+  <section>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report a Damaged Book</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track a Ticket</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Help</h2>
+    <ul>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+    </ul>
+  </section>
+  <p id="copyright">&copy; 2026 ShelfSense. All rights reserved.</p>
+</footer>
+</body>
+</html>

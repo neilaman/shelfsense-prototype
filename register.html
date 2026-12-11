@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | ShelfSense (prototype)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+
+<div id="topbar">
+  <span>Hours: Mon-Fri 8:00 AM - 5:00 PM</span>
+  <span><a href="mailto:library@example.edu">library@example.edu</a></span>
+</div>
+
+<div id="sticky-top">
+<header id="site-header">
+  <a href="index.html" id="brand">
+    <img src="assets/img/logo.png" alt="ShelfSense logo" width="48" height="48">
+    <span>ShelfSense</span>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report Damage</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track Ticket</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="Account"><ul><li><a href="login.html">Log in</a></li><li><a href="register.html">Register</a></li></ul></nav>
+</header>
+</div>
+
+<main id="main">
+<p><em>Prototype: static wireframe with sample data. Forms do not submit. <a href="sitemap.html">All pages</a></em></p>
+<h1>Create an account</h1>
+<form action="#" method="post">
+  <p><label for="school_id">School ID</label><br><input id="school_id" type="text" name="school_id" value="" required></p>
+  <p><label for="first_name">First name</label><br><input id="first_name" type="text" name="first_name" value="" required></p>
+  <p><label for="last_name">Last name</label><br><input id="last_name" type="text" name="last_name" value="" required></p>
+  <p><label for="email">Email</label><br><input id="email" type="email" name="email" value="" required></p>
+  <p><label for="i_am_a">I am a</label><br><select id="i_am_a" name="i_am_a" required><option>Student</option><option>Faculty</option><option>Staff</option></select></p>
+  <p><label for="department">Department</label><br><select id="department" name="department" required><option>College of Information Technology</option><option>College of Business</option><option>College of Education</option></select></p>
+  <p><label for="phone_optional">Phone (optional)</label><br><input id="phone_optional" type="text" name="phone_optional" value=""></p>
+  <p><label for="password_min._8_characters">Password (min. 8 characters)</label><br><input id="password_min._8_characters" type="password" name="password_min._8_characters" value="" required></p>
+  <p><label for="confirm_password">Confirm password</label><br><input id="confirm_password" type="password" name="confirm_password" value="" required></p>
+  <button type="submit">Register</button>
+</form>
+<p>Already registered? <a href="login.html">Log in</a></p>
+
+</main>
+
+<footer id="site-footer">
+  <section>
+    <h2>ShelfSense</h2>
+    <p>Library Book Damage &amp; Request System for World Citi Colleges.</p>
+  </section>
+  <section>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report a Damaged Book</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track a Ticket</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Help</h2>
+    <ul>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+    </ul>
+  </section>
+  <p id="copyright">&copy; 2026 ShelfSense. All rights reserved.</p>
+</footer>
+</body>
+</html>

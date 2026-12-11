@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a Book | ShelfSense (prototype)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+
+<div id="topbar">
+  <span>Hours: Mon-Fri 8:00 AM - 5:00 PM</span>
+  <span><a href="mailto:library@example.edu">library@example.edu</a></span>
+</div>
+
+<div id="sticky-top">
+<header id="site-header">
+  <a href="index.html" id="brand">
+    <img src="assets/img/logo.png" alt="ShelfSense logo" width="48" height="48">
+    <span>ShelfSense</span>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report Damage</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track Ticket</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="Account"><ul><li><a href="dashboard.html">Dashboard</a></li><li><a href="tickets.html">My Tickets</a></li><li><a href="notifications.html">Notifications (2)</a></li><li><a href="profile.html">Sam</a></li><li><a href="login.html">Log out</a></li></ul></nav>
+</header>
+</div>
+
+<main id="main">
+<p><em>Prototype: static wireframe with sample data. Forms do not submit. <a href="sitemap.html">All pages</a></em></p>
+<h1>Request a Book</h1>
+<form action="#" method="post" enctype="multipart/form-data">
+  <p><label for="request_type">Request type</label><br><select id="request_type" name="request_type" required><option>New book (not in the library)</option><option>Replacement for a damaged book</option><option>Additional copy of an existing book</option></select></p>
+  <p><label for="title">Title</label><br><input id="title" type="text" name="title" value="" required></p>
+  <p><label for="author">Author</label><br><input id="author" type="text" name="author" value="" required></p>
+  <p><label for="isbn_optional">ISBN (optional)</label><br><input id="isbn_optional" type="text" name="isbn_optional" value=""></p>
+  <p><label for="publisher_optional">Publisher (optional)</label><br><input id="publisher_optional" type="text" name="publisher_optional" value=""></p>
+  <p><label for="edition_optional">Edition (optional)</label><br><input id="edition_optional" type="text" name="edition_optional" value=""></p>
+  <p><label for="category">Category</label><br><select id="category" name="category" required><option>Computer Science</option><option>Mathematics</option><option>Science</option><option>Business and Management</option><option>Education</option><option>Literature</option><option>Reference</option></select></p>
+  <p><label for="copies_needed">Copies needed</label><br><input id="copies_needed" type="number" name="copies_needed" value="1" required></p>
+  <p><label for="why_do_you_need_this_book?">Why do you need this book?</label><br><textarea id="why_do_you_need_this_book?" name="why_do_you_need_this_book?" rows="4" required></textarea></p>
+  <p><label for="supporting_photos_optional">Supporting photos (optional)</label><br><input id="supporting_photos_optional" type="file" name="supporting_photos_optional" multiple></p>
+  <button type="submit">Submit request</button>
+</form>
+
+</main>
+
+<footer id="site-footer">
+  <section>
+    <h2>ShelfSense</h2>
+    <p>Library Book Damage &amp; Request System for World Citi Colleges.</p>
+  </section>
+  <section>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="report-new.html">Report a Damaged Book</a></li>
+      <li><a href="request-new.html">Request a Book</a></li>
+      <li><a href="track.html">Track a Ticket</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Help</h2>
+    <ul>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+    </ul>
+  </section>
+  <p id="copyright">&copy; 2026 ShelfSense. All rights reserved.</p>
+</footer>
+</body>
+</html>

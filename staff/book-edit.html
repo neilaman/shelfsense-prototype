@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit Book | ShelfSense (prototype)</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+
+<div id="topbar">
+  <span>Hours: Mon-Fri 8:00 AM - 5:00 PM</span>
+  <span><a href="mailto:library@example.edu">library@example.edu</a></span>
+</div>
+
+<div id="sticky-top">
+<header id="site-header">
+  <a href="../index.html" id="brand">
+    <img src="../assets/img/logo.png" alt="ShelfSense logo" width="48" height="48">
+    <span>ShelfSense</span>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../catalog.html">Catalog</a></li>
+      <li><a href="../report-new.html">Report Damage</a></li>
+      <li><a href="../request-new.html">Request a Book</a></li>
+      <li><a href="../track.html">Track Ticket</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="Account"><ul><li><a href="../staff/dashboard.html">Dashboard</a></li><li><a href="../notifications.html">Notifications (3)</a></li><li><a href="../profile.html">Lia</a></li><li><a href="../login.html">Log out</a></li></ul></nav>
+</header>
+  <nav id="staff-nav" aria-label="Staff">
+    <strong>Staff:</strong>
+    <a href="../staff/reports.html">Damage Reports</a> |
+    <a href="../staff/requests.html">Book Requests</a> |
+    <a href="../staff/books.html">Books</a> |
+    <a href="../staff/manage.html">Content &amp; Lists</a> |
+    <a href="../staff/messages.html">Messages</a> |
+    <a href="../staff/users.html">Users</a> |
+    <a href="../staff/settings.html">Settings</a> |
+    <a href="../staff/logs.html">Audit Log</a>
+  </nav>
+</div>
+
+<main id="main">
+<p><em>Prototype: static wireframe with sample data. Forms do not submit. <a href="../sitemap.html">All pages</a></em></p>
+<p><a href="books.html">&larr; All books</a></p>
+<h1>Edit: Introduction to Algorithms</h1>
+<form action="#" method="post">
+  <p><label for="title">Title</label><br><input id="title" type="text" name="title" value="Introduction to Algorithms" required></p>
+  <p><label for="author">Author</label><br><input id="author" type="text" name="author" value="Cormen, Leiserson, Rivest, Stein" required></p>
+  <p><label for="isbn">ISBN</label><br><input id="isbn" type="text" name="isbn" value="9780262046305"></p>
+  <p><label for="publisher">Publisher</label><br><input id="publisher" type="text" name="publisher" value="MIT Press"></p>
+  <p><label for="edition">Edition</label><br><input id="edition" type="text" name="edition" value="4th"></p>
+  <p><label for="year_published">Year published</label><br><input id="year_published" type="number" name="year_published" value="2022"></p>
+  <p><label for="category">Category</label><br><select id="category" name="category" required><option>Computer Science</option><option>Mathematics</option><option>Science</option><option>Business and Management</option><option>Education</option><option>Literature</option><option>Reference</option></select></p>
+  <p><label for="description">Description</label><br><textarea id="description" name="description" rows="3"></textarea></p>
+  <button type="submit">Save book</button>
+</form>
+<h2>Copies</h2>
+<table>
+<thead><tr><th>Accession no.</th><th>Status</th><th>Shelf location</th></tr></thead>
+<tbody>
+<tr><td>ACC-000001</td><td><select><option>Under repair</option><option>Available</option><option>Damaged</option><option>Lost</option><option>Withdrawn</option></select></td><td><select><option>2nd - Computer Science (CS-01)</option></select></td></tr>
+<tr><td>ACC-000002</td><td><select><option>Available</option><option>Borrowed</option><option>Damaged</option></select></td><td><select><option>2nd - Computer Science (CS-01)</option></select></td></tr>
+</tbody>
+</table>
+<button type="submit">Save copies</button>
+<h3>Add copies</h3>
+<form action="#" method="post"><label for="n">How many</label> <input id="n" type="number" value="1"> <label for="sh">Shelf</label> <select id="sh"><option>2nd - Computer Science (CS-01)</option></select> <button type="submit">Add</button></form>
+
+</main>
+
+<footer id="site-footer">
+  <section>
+    <h2>ShelfSense</h2>
+    <p>Library Book Damage &amp; Request System for World Citi Colleges.</p>
+  </section>
+  <section>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="../catalog.html">Catalog</a></li>
+      <li><a href="../report-new.html">Report a Damaged Book</a></li>
+      <li><a href="../request-new.html">Request a Book</a></li>
+      <li><a href="../track.html">Track a Ticket</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Help</h2>
+    <ul>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact Us</a></li>
+      <li><a href="../privacy.html">Privacy Policy</a></li>
+      <li><a href="../terms.html">Terms of Use</a></li>
+    </ul>
+  </section>
+  <p id="copyright">&copy; 2026 ShelfSense. All rights reserved.</p>
+</footer>
+</body>
+</html>
